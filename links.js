@@ -17,8 +17,8 @@ const SITE_LINKS = {
   email: "sagarmmanit@gmail.com",
 
   // Download links — intentionally empty; paste your URLs later
-  elementalStaffsDownload: "",
-  pulseBoostDownload: "",
+  elementalStaffsDownload: "https://github.com/manitsagar-dev/Elemental-Staffs",
+  pulseBoostDownload: "https://github.com/manitsagar-dev/Pulse-Boost",
 
   // Optional GitHub link
   github: ""
