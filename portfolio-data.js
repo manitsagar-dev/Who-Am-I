@@ -29,30 +29,30 @@ const PORTFOLIO_DATA = {
   // ==========================================================
   collaborators: [
     {
-      name: "Your first collaborator",
-      role: "Creator / project partner",
-      detail: "Replace this card with a person, server or brand.",
+      name: "Total Danger Gaming",
+      role: "Web Designer",
+      detail: "Slayers X Reunited.",
       icon: "images/icons/collaborator-01.svg",
-      url: ""
+      url: "https://discord.gg/QADtjkk7Vk"
     },
     {
-      name: "Your second collaborator",
-      role: "Discord community",
+      name: "Atom X Blaze",
+      role: "Discord Bot",
       detail: "Add the logo and details of another community here.",
       icon: "images/icons/collaborator-02.svg",
       url: ""
     },
     {
-      name: "Your third collaborator",
-      role: "Minecraft project",
-      detail: "Add a client, creator or Minecraft project you worked with.",
+      name: "You Can be here",
+      role: "Minecraft project and much more",
+      detail: "Our Project",
       icon: "images/icons/collaborator-03.svg",
       url: ""
     },
     {
-      name: "Your fourth collaborator",
-      role: "Server / brand",
-      detail: "Duplicate this object to add more people or communities.",
+      name: "You Can be here",
+      role: "Discord bots and much more",
+      detail: "Our Project",
       icon: "images/icons/collaborator-04.svg",
       url: ""
     }
