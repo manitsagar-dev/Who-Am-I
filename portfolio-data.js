@@ -33,28 +33,28 @@ const PORTFOLIO_DATA = {
       role: "Web Designer",
       detail: "Slayers X Reunited.",
       icon: "images/icons/collaborator-01.svg",
-      url: "https://discord.gg/QADtjkk7Vk"
+      url: "https://slayer-x-reunited.vercel.app/"
     },
     {
       name: "Atom X Blaze",
-      role: "Discord Bot",
+      role: "Uwu",
       detail: "Add the logo and details of another community here.",
       icon: "images/icons/collaborator-02.svg",
-      url: ""
+      url: "No Link"
     },
     {
       name: "You Can be here",
       role: "Minecraft project and much more",
       detail: "Our Project",
       icon: "images/icons/collaborator-03.svg",
-      url: ""
+      url: "gg"
     },
     {
       name: "You Can be here",
       role: "Discord bots and much more",
       detail: "Our Project",
       icon: "images/icons/collaborator-04.svg",
-      url: ""
+      url: "gg"
     }
   ]
 };
