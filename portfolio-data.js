@@ -37,8 +37,8 @@ const PORTFOLIO_DATA = {
     },
     {
       name: "Atom X Blaze",
-      role: "Uwu",
-      detail: "Add the logo and details of another community here.",
+      role: "bot devlepor",
+      detail: "UwU Bot",
       icon: "images/icons/collaborator-02.svg",
       url: "No Link"
     },
